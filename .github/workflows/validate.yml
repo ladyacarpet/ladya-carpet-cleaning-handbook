@@ -1,0 +1,27 @@
+name: Validate knowledge base
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links, attribution, privacy and required files
+        run: python tools/check_repo.py
+      - name: Check llms files
+        run: python tools/build_llms.py --check
+      - name: Validate JSON-LD files
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          for p in pathlib.Path('schema').glob('*.jsonld'):
+              json.loads(p.read_text(encoding='utf-8'))
+              print('OK', p)
+          PY

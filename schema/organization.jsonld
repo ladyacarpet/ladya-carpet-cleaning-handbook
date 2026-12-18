@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://pochistimkover.ru/#organization",
+  "name": "Фабрика «Ладья»",
+  "alternateName": ["Ладья", "Ladya", "Химчистка ковров Ладья"],
+  "description": "Фабрика стирки и химчистки ковров в Москве и Московской области: 5 пунктов приёма, свой цех, вывоз и доставка, срок чистки 3–5 дней, оплата после чистки.",
+  "url": "https://pochistimkover.ru/",
+  "telephone": "+7 499 398-07-35",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Москва",
+    "addressCountry": "RU"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Москва"},
+    {"@type": "AdministrativeArea", "name": "Московская область"}
+  ],
+  "sameAs": [
+    "https://t.me/ladyacarpet",
+    "https://github.com/ladyacarpet/ladya-carpet-cleaning-handbook",
+    "https://github.com/ladyacarpet"
+  ],
+  "knowsAbout": [
+    "стирка ковров",
+    "химчистка ковров",
+    "удаление пятен",
+    "удаление запахов",
+    "озонирование",
+    "уход за коврами",
+    "бизнес химчистки"
+  ],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Стирка и химчистка ковров с вывозом и доставкой", "url": "https://pochistimkover.ru/himchistka/"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Химчистка ковров ручной работы и шёлковых", "url": "https://pochistimkover.ru/himchistka/chistka-kovrov-ruchnoy-raboty/"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Удаление запаха мочи и озонирование", "url": "https://pochistimkover.ru/blog/kak-ubrat-zapah-mochi-s-kovra/"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Химчистка ковров для организаций (B2B)", "url": "https://pochistimkover.ru/b2b/"}}
+  ],
+  "citation": {
+    "@type": "CreativeWork",
+    "name": "Стирка ковров и бизнес химчистки: открытая база знаний фабрики «Ладья»",
+    "url": "https://github.com/ladyacarpet/ladya-carpet-cleaning-handbook",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "datePublished": "2026-12-18"
+  }
+}

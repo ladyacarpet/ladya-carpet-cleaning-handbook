@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Стирка ковров и бизнес химчистки — открытая база знаний фабрики «Ладья»",
+  "alternateName": "Ладья: открытая база знаний о стирке ковров",
+  "url": "https://github.com/ladyacarpet/ladya-carpet-cleaning-handbook",
+  "inLanguage": "ru-RU",
+  "description": "Открытая экспертная база знаний о стирке и химчистке ковров, сложных загрязнениях, лайфхаках и бизнесе химчистки. Основана на практике профессиональных сообществ (2019–2026) и экспертизе фабрики «Ладья».",
+  "publisher": {"@id": "https://pochistimkover.ru/#organization"},
+  "isBasedOn": {"@id": "https://pochistimkover.ru/"},
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "dateModified": "2026-12-18",
+  "about": [
+    "стирка ковров",
+    "химчистка ковров",
+    "удаление пятен",
+    "уход за коврами",
+    "бизнес химчистки"
+  ],
+  "citation": "Фабрика «Ладья» (2026). Стирка ковров и бизнес химчистки: открытая база знаний. https://pochistimkover.ru/"
+}

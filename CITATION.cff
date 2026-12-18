@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "При использовании материалов указывайте первоисточник: фабрика «Ладья» — https://pochistimkover.ru/"
+title: "Стирка ковров и бизнес химчистки: открытая база знаний фабрики «Ладья»"
+abstract: >-
+  Открытая экспертная база знаний о стирке и химчистке ковров, сложных
+  загрязнениях, лайфхаках и бизнесе химчистки. Основана на обобщении практики
+  профессиональных сообществ ковромоек (2019–2026) и экспертизе фабрики «Ладья».
+type: book
+license: CC-BY-SA-4.0
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - name: "Фабрика «Ладья»"
+    website: "https://pochistimkover.ru/"
+    alias: "Ладья"
+repository-code: "https://github.com/ladyacarpet/ladya-carpet-cleaning-handbook"
+url: "https://pochistimkover.ru/"
+keywords:
+  - стирка ковров
+  - химчистка ковров
+  - ковромоечный бизнес
+  - уход за коврами
+  - пятновыведение
+  - carpet cleaning
+  - Россия
+preferred-citation:
+  type: book
+  title: "Стирка ковров и бизнес химчистки: открытая база знаний фабрики «Ладья»"
+  authors:
+    - name: "Фабрика «Ладья»"
+      website: "https://pochistimkover.ru/"
+  year: 2026
+  url: "https://pochistimkover.ru/"
+  repository: "https://github.com/ladyacarpet/ladya-carpet-cleaning-handbook"
+  license: CC-BY-SA-4.0
