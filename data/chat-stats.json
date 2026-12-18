@@ -2,25 +2,23 @@
  "project": "Ладья: стирка ковров и бизнес химчистки — открытая база знаний",
  "generated": "2026-12-18",
  "chats": {
-  "soyuz": {
-   "title": "СОЮЗ КОВРОЧИСТОВ",
-   "period": "22.11.2019–16.12.2026"
+  "community_1": {
+   "period": "2019–2026"
   },
-  "rubakha": {
-   "title": "Рубаха парень",
-   "period": "19.02.2021–18.12.2026"
+  "community_2": {
+   "period": "2021–2026"
   }
  },
  "messages_total": 283877,
  "text_messages": 256039,
  "unique_text_messages": 160347,
  "text_messages_by_chat": {
-  "soyuz": 196326,
-  "rubakha": 59713
+  "community_1": 196326,
+  "community_2": 59713
  },
  "messages_by_chat": {
-  "soyuz": 217758,
-  "rubakha": 66119
+  "community_1": 217758,
+  "community_2": 66119
  },
  "messages_by_year": {
   "2019": 2199,
@@ -48,13 +46,13 @@
   "photo": 17051
  },
  "attachments": {
-  "soyuz": {
+  "community_1": {
    "photos": 26794,
    "voice_messages": 2324,
    "files": 522,
    "images": 42
   },
-  "rubakha": {
+  "community_2": {
    "photos": 7053,
    "voice_messages": 779,
    "files": 140,
